@@ -1,0 +1,55 @@
+Myanmar Name Toolkit — licensing
+================================
+
+This repository mixes original code with data from other projects, so one
+licence does not cover all of it. Read this together with NOTICE, which
+credits every source.
+
+
+1. Original code
+----------------
+index.html, assets/engine.js, assets/app.js, assets/styles.css and this
+repository's own documentation are released under the MIT licence:
+
+  Copyright (c) 2026 Lawimon2
+
+  Permission is hereby granted, free of charge, to any person obtaining a
+  copy of this software and associated documentation files (the "Software"),
+  to deal in the Software without restriction, including without limitation
+  the rights to use, copy, modify, merge, publish, distribute, sublicense,
+  and/or sell copies of the Software, and to permit persons to whom the
+  Software is furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+  THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+  DEALINGS IN THE SOFTWARE.
+
+
+2. Bundled third-party work
+---------------------------
+Each keeps its own licence. See NOTICE for the full list.
+
+  data/names.json             derived from ye-kyaw-thu/myRoman, Apache-2.0,
+                              plus the dictionaries named in NOTICE
+  assets/rabbit.js            Rabbit-Converter/Rabbit, WTFPL
+  assets/fonts/Pyidaungsu-*   (c) MCF, SIL Open Font License 1.1
+  data/sources/*              shipped unmodified, each under its own licence
+
+
+3. The project as a whole
+-------------------------
+One of the bundled dictionaries, MgHla/Myanmar-Name_en-2-mm, is CC BY-NC-ND
+4.0. Its NonCommercial term applies to anything distributed with it, so this
+repository and the site built from it are for NON-COMMERCIAL use.
+
+If you want to reuse this work commercially, take the MIT code in section 1
+and rebuild the index from Apache-2.0 and MIT sources only — the build is
+documented in README.md and the result is a drop-in replacement for
+data/names.json.

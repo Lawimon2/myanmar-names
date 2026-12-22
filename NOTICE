@@ -1,0 +1,80 @@
+Myanmar Name Toolkit — attribution notice
+=========================================
+
+This project is built from other people's work. Every source is listed here
+with what it contributes and the licence it carries. Original files, where
+they are shipped, are under data/sources/ and are not modified.
+
+
+1. ye-kyaw-thu/myRoman                          Apache License 2.0
+   https://github.com/ye-kyaw-thu/myRoman
+   Burmese Romanization Corpora. person-name/person-name.ver1.0.txt — 100,121
+   lines pairing a Myanmar name, its syllable segmentation and a romanisation
+   in use — is the backbone of this project. The syllable tables, the name
+   list and the spelling variants in data/names.json are all derived from it.
+   Licence text: data/sources/myRoman_LICENSE-Apache-2.0.txt
+   Changes made: the corpus was read and reorganised into an index of
+   syllable/romanisation frequencies and unique names. No line was altered.
+
+2. Rabbit-Converter/Rabbit                      WTFPL
+   https://github.com/Rabbit-Converter/Rabbit
+   Zawgyi <-> Unicode conversion rules. Vendored verbatim as assets/rabbit.js.
+   Licence text: data/sources/Rabbit_LICENSE.md
+
+3. trhura/python-myanmar                        MIT
+   https://github.com/trhura/python-myanmar
+   Myanmar text processing library. Consulted for syllable handling and
+   encoding conversion. No code copied.
+
+4. ageekdev/myanmar-name-converter-flutter      MIT
+   https://github.com/ageekdev/myanmar-name-converter-flutter
+   Two-way Myanmar name converter. Consulted for the conversion approach.
+   No code copied.
+
+5. myanmaropenwordnet/mya2rom                   CC BY-SA 4.0
+   https://github.com/myanmaropenwordnet/mya2rom
+   Scholarly romanisation of Myanmar script (IPA, MLCTS). Its syllable rules
+   were consulted. Nothing from it is copied into the shipped index, so the
+   share-alike term is not triggered.
+
+6. MgHla/Myanmar-Name_en-2-mm                   CC BY-NC-ND 4.0
+   https://github.com/MgHla/Myanmar-Name_en-2-mm
+   12,005 English -> Myanmar name pairs. The NoDerivatives term means an
+   adapted copy may not be distributed, so the file is shipped byte for byte
+   as data/sources/MgHla_MyanmarName-en-mm.csv together with its licence, and
+   the app reads it rather than rewriting it. The NonCommercial term is why
+   this site as a whole is published for non-commercial use.
+   Licence text: data/sources/MgHla_LICENSE-CC-BY-NC-ND-4.0.md
+
+7. aungkoman — Myanmar Name Dictionary          no licence stated
+   https://gist.github.com/aungkoman/9279180344ab2e1e2ad0d56262fedb31
+   1,498 syllable pairs in both directions.
+
+8. saturngod/myanmar_names                      no licence stated
+   https://github.com/saturngod/myanmar_names
+   1,089 unique syllable pairs, themselves derived from myRoman.
+
+9. Michael95-m/myanmar_names                    no licence stated
+   https://github.com/Michael95-m/myanmar_names
+   2,924 syllable pairs in both directions, rule-based converter.
+
+10. L16H7/Myanmar_Names                         no licence stated
+    https://github.com/L16H7/Myanmar_Names
+    3,020 male and 2,304 female Myanmar first names. The basis of the
+    "who uses this name" hint.
+    Files shipped: data/sources/L16H7_sorted-males.txt, L16H7_sorted-females.txt
+
+11. Pyidaungsu                                  SIL Open Font License 1.1
+    https://github.com/hypertant/fonts/tree/main/apps/Pyidaungsu
+    (c) MCF. The Myanmar typeface this site is set in, bundled at
+    assets/fonts/. Licence text: assets/fonts/OFL.txt
+
+
+A note on sources 7 to 10
+-------------------------
+These four repositories state no licence. In most jurisdictions that means the
+author keeps all rights, and permission to redistribute has not been granted.
+They are included at the explicit request of this repository's owner, credited
+in full here and in the app, and used for reference and study only. Any of
+their authors who would rather not be included can open an issue and the
+material will be removed.
