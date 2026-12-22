@@ -1,0 +1,3 @@
+# source files are shipped unmodified — keep their bytes exactly as published
+data/sources/** -text
+assets/rabbit.js -text
